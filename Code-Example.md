@@ -1,5 +1,5 @@
 # 简体中文
-简体中文 | [English](https://github.com/mrqx0195/slashblade-js/wiki/Events#english)
+简体中文 | [English](https://github.com/mrqx0195/slashblade-js/wiki/Code-Example#english)
 
 这是一个基本示例：
 
@@ -68,7 +68,7 @@ ServerEvents.highPriorityData(event => {
 ```
 
 # English
-[简体中文](https://github.com/mrqx0195/slashblade-js/wiki/Events#简体中文) | English
+[简体中文](https://github.com/mrqx0195/slashblade-js/wiki/Code-Example#简体中文) | English
 
 This is a basic example:
 ```javascript
